@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar · MPS · Grupo AP Imprima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="login">
+    <!-- Painel da marca -->
+    <section class="brand" aria-label="Meu Próprio Sistema">
+      <span class="bubble b1"></span>
+      <span class="bubble b2"></span>
+      <span class="bubble b3"></span>
+      <span class="bubble b4"></span>
+
+      <div class="brand-content">
+        <div class="logo">
+          <!-- Substitua pelo arquivo do logo oficial quando disponível -->
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M6 18 L22 10 L22 54 L6 58 Z" fill="#fff"/>
+            <path d="M26 8 L42 2 L42 50 L26 56 Z" fill="#fff" opacity=".9"/>
+            <path d="M46 14 Q60 10 60 22 L60 28 Q50 26 50 34 Q60 34 60 46 Q60 58 46 62 L46 52 Q52 50 52 46 Q46 46 46 36 Z" fill="#fff"/>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-top">MEU PRÓPRIO</span>
+            <span class="logo-bottom">SISTEMA</span>
+          </div>
+        </div>
+
+        <p class="company">Grupo AP Imprima</p>
+
+        <ul class="features">
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+            </span>
+            Planejamento Estratégico
+          </li>
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </span>
+            Controle Financeiro
+          </li>
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>
+            </span>
+            Metas e Resultados
+          </li>
+        </ul>
+      </div>
+
+      <footer class="brand-footer">© MPS · Grupo AP Imprima 2026</footer>
+    </section>
+
+    <!-- Formulário -->
+    <section class="form-side">
+      <form class="form" id="login-form" novalidate>
+        <header>
+          <h1>Bem-vindo de volta</h1>
+          <p>Entre com suas credenciais para continuar</p>
+        </header>
+
+        <label class="field">
+          <span class="field-label">Email</span>
+          <span class="input">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <input type="email" name="email" placeholder="seu@email.com" autocomplete="email" required />
+          </span>
+        </label>
+
+        <div class="field">
+          <div class="field-row">
+            <label class="field-label" for="password">Senha</label>
+            <a href="#" class="link-small">Esqueceu sua senha?</a>
+          </div>
+          <span class="input">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required />
+            <button type="button" class="toggle" id="toggle-password" aria-label="Mostrar senha">
+              <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </span>
+        </div>
+
+        <p class="error" id="form-error" role="alert"></p>
+
+        <button type="submit" class="submit">
+          Entrar
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+
+        <div class="divider"><span>ou</span></div>
+
+        <a href="#" class="link-strong">Criar uma conta nova</a>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
